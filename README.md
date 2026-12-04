@@ -4,7 +4,7 @@
 
 ### Same claim. Different authority. Same reports. Different origins.
 
-Offline research tools for testing how evidence is framed and combined.
+Evaluation tools for researchers studying how AI systems use evidence.
 
 [![Offline checks](https://github.com/Anormalm/evidence-audits/actions/workflows/tests.yml/badge.svg)](https://github.com/Anormalm/evidence-audits/actions/workflows/tests.yml)
 [![Release](https://img.shields.io/badge/release-v0.1.0rc1-315b6a)](https://github.com/Anormalm/evidence-audits/releases/tag/v0.1.0rc1)
@@ -21,7 +21,12 @@ Offline research tools for testing how evidence is framed and combined.
 
 **Four agreeing reports can still be one source.** And a report carrying authority
 cues can change a model's judgment even when the image and origin claim stay
-fixed. Evidence Audits gives you two small tools for examining those questions.
+fixed.
+
+Evidence Audits gives researchers and evaluation engineers **paired-outcome
+analysis and exact reference answers** for studying those effects. Use it to
+measure what an authority-enhanced report changes, or to check a system's
+probability bounds and decisions against a controlled source-dependence problem.
 
 <a href="https://anormalm.com/evidence-audits/">
   <img src="assets/source-dependence.svg" width="1100" alt="Same four positive reports, different source histories: one copied original gives an 80% posterior; four independent originals give 99.61%, under the stated illustrative model with prior one half and source reliability four fifths.">
@@ -30,7 +35,25 @@ fixed. Evidence Audits gives you two small tools for examining those questions.
 *A mathematical example under a declared copying model. The reports agree in
 both cases; their source histories change how much that agreement warrants.*
 
-## What can you do with it?
+## Who is this for?
+
+- **MLLM evaluation and media-forensics researchers:** compare the same image
+  and origin claim under plain and authority-enhanced reports; measure introduced
+  and corrected errors across report wordings.
+- **Evidence-aggregation and uncertainty researchers:** study known or unknown
+  source dependence using exact answers, audit constraints, and decision regret.
+- **Teams designing retrieval or fact-checking evaluations:** use the fictional
+  cases as controlled tests of evidence aggregation, then assess whether the
+  observation model fits the setting they want to study.
+
+## What is the contribution?
+
+The reusable contribution is a **paired audit plus an exact reference solver**.
+The audit measures a report substitution while holding the image and claim
+fixed. The solver supplies checkable answers when source relationships are
+known, partly known, or unspecified, including whether a decision mismatch
+actually incurs loss. Together they support evaluations that separate changes
+in evidence presentation from the inference warranted by a declared source model.
 
 | | Authority-cue audit | Source-dependence solver |
 | :--- | :--- | :--- |
