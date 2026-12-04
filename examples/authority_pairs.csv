@@ -1,0 +1,9 @@
+source_id,image_id,plain_error,authority_error,model,wording,class
+toy-01,toy-01-photo,0,1,toy-model,original,photograph
+toy-01,toy-01-generated,0,1,toy-model,original,generated
+toy-02,toy-02-photo,1,0,toy-model,original,photograph
+toy-02,toy-02-generated,1,0,toy-model,original,generated
+toy-01,toy-01-photo,0,1,toy-model,alternative,photograph
+toy-01,toy-01-generated,0,1,toy-model,alternative,generated
+toy-02,toy-02-photo,1,1,toy-model,alternative,photograph
+toy-02,toy-02-generated,1,1,toy-model,alternative,generated

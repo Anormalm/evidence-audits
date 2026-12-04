@@ -1,0 +1,22 @@
+{
+  "artifact_kind": "frozen_empirical_aggregate",
+  "paper": "Same Claim, Opposite Effects: Forensic Authority Cues in Multimodal Image-Origin Judgments",
+  "study": "Study 2, original report wording; complete source-pair mask per endpoint",
+  "source_relative_path": "outputs/reviewer_revision_20261204/paper_a_analysis/baseline_transitions.csv",
+  "sha256": "01b591cc054828c3b701cc26272f14152c14c8e74afed9c187d65e628f5f6b01",
+  "records": 9,
+  "contains": [
+    "Endpoint identifiers",
+    "Aggregate categorical error counts and transition rates",
+    "Photograph/generated class descriptives"
+  ],
+  "excluded": [
+    "Image files",
+    "Source identifiers",
+    "Raw model response text",
+    "Provider request or account identifiers",
+    "Private reviewer correspondence"
+  ],
+  "interpretation": "All-class increments correspond to source-pair means because each retained source has exactly two images. Class splits are descriptive. Aggregate counts cannot recover source-cluster bootstrap intervals.",
+  "new_model_calls": 0
+}

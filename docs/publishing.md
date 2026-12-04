@@ -1,0 +1,55 @@
+# Release and deployment
+
+The intended destinations serve different users:
+
+1. **GitHub:** the canonical Python tools, tests, documentation, provenance, and
+   issue tracker.
+2. **Hugging Face Dataset:** the whitelisted fictional cases and exact reference
+   labels, with construction and intended-use documentation.
+3. **Hugging Face Static Space:** the interactive reference explorer, using the
+   precomputed dataset without a model backend or API key.
+
+## Prepare locally
+
+```bash
+PYTHONPATH=src python -m unittest discover -s tests -v
+python scripts/check_release.py
+python scripts/build_huggingface.py
+```
+
+The generated `dist/huggingface-dataset` and `dist/huggingface-space` directories
+are standalone upload candidates. Neither command uploads data or creates a
+remote repository. Keep the complete working research directory and historical
+archives outside the public Git history.
+
+The author approved the public GitHub repository
+[`Anormalm/evidence-audits`](https://github.com/Anormalm/evidence-audits), the MIT
+code license, and the scoped CC BY 4.0 data license on 4 December 2026.
+A Hugging Face owner has not been selected; these packages are prepared for a
+separate deployment.
+
+For each release, record its commit and tag the tested version. Add paper URLs and final
+bibliographic metadata when a public version is available. Do not invent a DOI
+or acceptance status.
+
+## Review-time links
+
+Keep anonymous reviewer artifacts distinct from this author-branded repository.
+AIGCTrustDetect adopts ARR's anonymity instructions for linked repositories;
+TIME requires double-blind submissions. Current public instructions do not
+establish a blanket embargo on public code, but they do require care with links
+provided directly to reviewers.
+
+## Platform references
+
+- [GitHub repository licensing](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
+- [GitHub citation files](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files)
+- [Hugging Face dataset cards](https://huggingface.co/docs/hub/datasets-cards)
+- [Hugging Face Static Spaces](https://huggingface.co/docs/hub/spaces-sdks-static)
+- [Hugging Face Space requirements](https://huggingface.co/docs/hub/spaces-overview)
+- [ARR anonymous-review instructions](https://aclrollingreview.org/cfp#instructions-for-two-way-anonymized-review)
+- [TIME submission instructions](https://time.griffith.edu.au/workshop/time2027/submission/)
+
+Platform rules were checked on 4 December 2026. Hosting eligibility and service
+terms may change; the core package remains usable locally.
+

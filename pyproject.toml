@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evidence-audits"
+version = "0.1.0rc1"
+description = "Paired authority-cue audits and exact inference under source dependence"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Lifan Hu"}]
+dependencies = []
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+evidence-audits = "evidence_audits.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Anormalm/evidence-audits"
+Issues = "https://github.com/Anormalm/evidence-audits/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

@@ -1,0 +1,48 @@
+{"case_id":"R001","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[-1,-1,-1,-1],"prior":"1/5","reliability":"13/20"}}
+{"case_id":"R002","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[-1,1,1,-1],"prior":"1/5","reliability":"13/20"}}
+{"case_id":"R003","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[1,1,1,1],"prior":"1/5","reliability":"13/20"}}
+{"case_id":"R004","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[1,-1,-1,-1],"prior":"1/5","reliability":"13/20"}}
+{"case_id":"R005","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[-1,-1,-1,-1],"prior":"1/5","reliability":"3/4"}}
+{"case_id":"R006","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[-1,-1,-1,-1],"prior":"1/5","reliability":"3/4"}}
+{"case_id":"R007","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[-1,-1,1,1],"prior":"1/5","reliability":"3/4"}}
+{"case_id":"R008","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[-1,-1,-1,-1],"prior":"1/5","reliability":"3/4"}}
+{"case_id":"R009","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[1,1,1,1],"prior":"1/2","reliability":"13/20"}}
+{"case_id":"R010","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[-1,1,-1,1],"prior":"1/2","reliability":"13/20"}}
+{"case_id":"R011","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[1,-1,1,1],"prior":"1/2","reliability":"13/20"}}
+{"case_id":"R012","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[-1,1,1,1],"prior":"1/2","reliability":"13/20"}}
+{"case_id":"R013","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[1,1,1,1],"prior":"1/2","reliability":"3/4"}}
+{"case_id":"R014","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[1,-1,1,-1],"prior":"1/2","reliability":"3/4"}}
+{"case_id":"R015","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[-1,-1,-1,-1],"prior":"1/2","reliability":"3/4"}}
+{"case_id":"R016","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[-1,-1,-1,-1],"prior":"1/2","reliability":"3/4"}}
+{"case_id":"R017","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[1,1,1,1],"prior":"4/5","reliability":"13/20"}}
+{"case_id":"R018","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[-1,1,1,-1],"prior":"4/5","reliability":"13/20"}}
+{"case_id":"R019","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[1,-1,-1,-1],"prior":"4/5","reliability":"13/20"}}
+{"case_id":"R020","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[1,1,1,-1],"prior":"4/5","reliability":"13/20"}}
+{"case_id":"R021","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[1,1,1,1],"prior":"4/5","reliability":"3/4"}}
+{"case_id":"R022","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[-1,1,1,-1],"prior":"4/5","reliability":"3/4"}}
+{"case_id":"R023","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[1,-1,-1,1],"prior":"4/5","reliability":"3/4"}}
+{"case_id":"R024","cohort":"fresh4","construction":"sampled event and source readings","input":{"readings":[1,-1,-1,1],"prior":"4/5","reliability":"3/4"}}
+{"case_id":"R025","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[1,-1,-1,-1,1,1,1,-1],"prior":"1/5","reliability":"13/20"}}
+{"case_id":"R026","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[-1,1,-1,1,-1,-1,1,1],"prior":"1/5","reliability":"13/20"}}
+{"case_id":"R027","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[1,1,1,-1,1,-1,1,1],"prior":"1/5","reliability":"13/20"}}
+{"case_id":"R028","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[-1,1,1,-1,1,1,1,1],"prior":"1/5","reliability":"13/20"}}
+{"case_id":"R029","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[-1,1,-1,1,1,1,-1,-1],"prior":"1/5","reliability":"3/4"}}
+{"case_id":"R030","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[-1,1,1,1,-1,-1,1,-1],"prior":"1/5","reliability":"3/4"}}
+{"case_id":"R031","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[1,-1,-1,-1,1,-1,-1,-1],"prior":"1/5","reliability":"3/4"}}
+{"case_id":"R032","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[1,-1,1,-1,1,1,1,1],"prior":"1/5","reliability":"3/4"}}
+{"case_id":"R033","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[1,-1,-1,1,1,-1,1,-1],"prior":"1/2","reliability":"13/20"}}
+{"case_id":"R034","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[1,1,-1,1,1,-1,-1,-1],"prior":"1/2","reliability":"13/20"}}
+{"case_id":"R035","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[-1,-1,-1,1,1,-1,-1,-1],"prior":"1/2","reliability":"13/20"}}
+{"case_id":"R036","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[1,1,-1,1,-1,1,1,1],"prior":"1/2","reliability":"13/20"}}
+{"case_id":"R037","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[-1,1,1,1,-1,-1,1,-1],"prior":"1/2","reliability":"3/4"}}
+{"case_id":"R038","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[-1,-1,1,1,-1,1,1,-1],"prior":"1/2","reliability":"3/4"}}
+{"case_id":"R039","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[1,-1,-1,-1,-1,-1,-1,1],"prior":"1/2","reliability":"3/4"}}
+{"case_id":"R040","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[-1,-1,-1,-1,-1,1,-1,1],"prior":"1/2","reliability":"3/4"}}
+{"case_id":"R041","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[1,1,-1,-1,-1,-1,1,1],"prior":"4/5","reliability":"13/20"}}
+{"case_id":"R042","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[1,-1,-1,1,-1,1,1,-1],"prior":"4/5","reliability":"13/20"}}
+{"case_id":"R043","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[1,-1,1,1,-1,1,1,1],"prior":"4/5","reliability":"13/20"}}
+{"case_id":"R044","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[-1,1,1,-1,1,1,1,1],"prior":"4/5","reliability":"13/20"}}
+{"case_id":"R045","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[-1,1,-1,1,-1,1,1,-1],"prior":"4/5","reliability":"3/4"}}
+{"case_id":"R046","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[-1,-1,-1,1,1,1,1,-1],"prior":"4/5","reliability":"3/4"}}
+{"case_id":"R047","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[1,-1,-1,-1,1,-1,-1,-1],"prior":"4/5","reliability":"3/4"}}
+{"case_id":"R048","cohort":"stress8","construction":"designed conditional-probability stress problem","input":{"readings":[1,1,1,1,-1,-1,1,1],"prior":"4/5","reliability":"3/4"}}

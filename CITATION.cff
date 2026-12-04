@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these tools, please cite this software and the relevant companion manuscript."
+type: software
+title: "Evidence Audits: Authority Cues and Source Dependence"
+authors:
+  - family-names: Hu
+    given-names: Lifan
+version: 0.1.0rc1
+date-released: 2026-12-04
+url: "https://github.com/Anormalm/evidence-audits"
+repository-code: "https://github.com/Anormalm/evidence-audits"
+license: MIT
+abstract: "Local tools for source-clustered paired error analysis and exact-copy source-dependence inference."
+keywords:
+  - evidence aggregation
+  - source dependence
+  - multimodal evaluation
+  - provenance
+  - authority cues
+

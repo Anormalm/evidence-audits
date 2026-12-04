@@ -1,0 +1,10 @@
+{
+  "description": "Illustrative four-report probability problem; no model call is made.",
+  "readings": [1, 1, -1, -1],
+  "prior": "1/2",
+  "reliability": "3/4",
+  "same_source": [],
+  "different_source": [],
+  "reported_bounds": ["2/5", "3/5"],
+  "reported_action": "true"
+}
