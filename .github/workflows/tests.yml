@@ -21,4 +21,12 @@ jobs:
       - run: evidence-audits dependence examples/dependence_case.json
       - run: python scripts/build_huggingface.py
       - run: python scripts/check_release.py
+  browser-client:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/model_client.test.mjs
 
