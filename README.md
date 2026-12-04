@@ -19,8 +19,8 @@ Offline research tools for testing how evidence is framed and combined.
 
 </div>
 
-**Four agreeing reports can still be one source.** And a more authoritative
-report can change a model's judgment even when the image and origin claim stay
+**Four agreeing reports can still be one source.** And a report carrying authority
+cues can change a model's judgment even when the image and origin claim stay
 fixed. Evidence Audits gives you two small tools for examining those questions.
 
 <a href="https://anormalm.com/evidence-audits/">
@@ -120,8 +120,8 @@ increments mean fewer.
 
 The four- and eight-report cohorts differ in construction as well as size.
 The reference answers are mathematical labels, distinct from empirical model
-predictions. Original image bytes and raw provider responses belong to the
-separate manuscript artifacts.
+predictions. Original image bytes and raw provider responses are outside this
+compact release.
 
 <details>
 <summary><strong>Build and run the explorer locally</strong></summary>
