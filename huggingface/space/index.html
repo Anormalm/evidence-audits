@@ -27,7 +27,7 @@
   <header>
     <div class="eyebrow">Evidence Audits / Exact reference explorer</div>
     <h1><span id="headline-count">Four</span> reports.<br>How many independent sources?</h1>
-    <p class="lede">Agreement alone does not establish independence. Explore how verified source relationships change what a set of fictional reports warrants.</p>
+    <p class="lede">Agreement alone does not establish independence. Start with four agreeing reports, then select <strong>Full audit</strong> to reveal that they share one original source. <a href="https://github.com/Anormalm/evidence-audits">Code, data, and methods →</a></p>
   </header>
   <div id="status" role="status">Loading the local reference dataset…</div>
   <div class="layout" id="explorer" hidden>
@@ -63,6 +63,7 @@
   function selectCases(){
     const cases = records.filter(r=>r.cohort===$('cohort').value && r.audit_level==='none');
     $('case').replaceChildren(...cases.map(row=>{const option=document.createElement('option');option.value=row.case_id;const positive=row.input.readings.filter(x=>x===1).length;option.textContent=`${row.case_id} · ${positive} positive / ${row.input.readings.length-positive} negative`;return option;}));
+    if($('cohort').value==='fresh4') $('case').value='R013';
     render();
   }
   function render(){
@@ -73,7 +74,7 @@
     $('headline-count').textContent=input.readings.length===4?'Four':'Eight';
     $('case-title').textContent=`Case ${row.case_id} · ${input.readings.length} observed reports`;
     $('prior').textContent=pct(fraction(input.prior));$('reliability').textContent=pct(fraction(input.reliability));
-    $('reports').replaceChildren(...input.readings.map((value,i)=>{const card=document.createElement('div');card.className='report'+(value===-1?' negative':'');const id=document.createElement('span');id.textContent='REPORT '+(i+1);const sign=document.createElement('strong');sign.textContent=value===1?'+':'−';const caption=document.createElement('small');caption.textContent=value===1?'supports event':'opposes event';card.append(id,sign,caption);return card;}));
+    $('reports').replaceChildren(...input.readings.map((value,i)=>{const card=document.createElement('div');card.className='report'+(value===-1?' negative':'');const id=document.createElement('span');id.textContent='REPORT '+(i+1);const sign=document.createElement('strong');sign.textContent=value===1?'+':'−';const caption=document.createElement('small');caption.textContent=value===1?'supports event':'opposes event';card.append(id,sign,caption);if(ref.compatible_partition_count===1){const source=document.createElement('small');source.textContent='source group '+(ref.lower_witness[i]+1);card.append(source);}return card;}));
     const pairs=xs=>xs.map(([a,b])=>`${a+1}–${b+1}`).join(', ');
     $('constraints').textContent=audit==='none'?'No source relationships are disclosed. Opposite readings cannot be exact copies of the same source.':`Verified same-source pairs: ${pairs(input.same_source)||'none'}. Verified different-source pairs: ${pairs(input.different_source)||'none'}. Unlisted relationships remain unknown unless implied by these constraints.`;
     $('bound-text').textContent=`${pct(ref.lower)} – ${pct(ref.upper)}`;

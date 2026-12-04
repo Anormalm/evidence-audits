@@ -1,5 +1,16 @@
 # Evidence Audits
 
+[![Offline checks](https://github.com/Anormalm/evidence-audits/actions/workflows/tests.yml/badge.svg)](https://github.com/Anormalm/evidence-audits/actions/workflows/tests.yml)
+
+**Four agreeing reports can contain only one source's worth of evidence.**
+This project makes that distinction inspectable, alongside a paired test of
+how authority cues change model errors.
+
+**[Try the live reference explorer](https://anormalm.github.io/evidence-audits/)**
+· [Quick start](#quick-start) · [Dataset](data/dependence/) · [Contribute](CONTRIBUTING.md)
+
+![The same four agreeing reports can arise from one copied source or four independent originals. Under the stated illustrative model, these give 80% and 99.61% posteriors.](assets/source-dependence.svg)
+
 Two small, offline tools for studying how a system uses evidence:
 
 - **Authority cues:** compare errors under a plain claim and an authority-enhanced
@@ -101,7 +112,8 @@ python scripts/check_release.py
 
 The tests cover analytic cases, source constraints, decision ties, paired
 transitions, clustering, invalid inputs, and frozen reference consistency.
-The CI workflow is included; its hosted status will only exist after publication.
+The [CI workflow](https://github.com/Anormalm/evidence-audits/actions/workflows/tests.yml)
+checks Python 3.10, 3.12, and 3.13, including the standalone dataset/demo exports.
 
 This repository extracts reusable methods from the papers. Full historical
 table reproduction is a separate artifact; the [research scope](docs/research_scope.md)
