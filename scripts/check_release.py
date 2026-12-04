@@ -8,7 +8,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 SKIP_DIRS = {".git", ".venv", "__pycache__", "dist", "build"}
-TEXT_SUFFIXES = {".py", ".md", ".json", ".jsonl", ".csv", ".toml", ".yml", ".yaml", ".html", ".cff", ".txt"}
+TEXT_SUFFIXES = {".py", ".md", ".json", ".jsonl", ".csv", ".toml", ".yml", ".yaml", ".html", ".cff", ".txt", ".js", ".mjs", ".svg"}
 
 
 def check():
@@ -56,7 +56,7 @@ def check():
             failures.append(f"Missing aggregate authority artifact: {name}")
     expected_exports = {
         "huggingface-dataset": {"README.md", "DATA_LICENSE.md", "CITATION.cff", "provenance.json", "cases.jsonl", "references.jsonl", "SHA256SUMS.json"},
-        "huggingface-space": {"README.md", "DATA_LICENSE.md", "CITATION.cff", "provenance.json", "index.html", "LICENSE", "cases.json", "SHA256SUMS.json"},
+        "huggingface-space": {"README.md", "DATA_LICENSE.md", "CITATION.cff", "provenance.json", "index.html", "model-client.mjs", "LICENSE", "cases.json", "SHA256SUMS.json"},
     }
     for folder, expected in expected_exports.items():
         directory = ROOT / "dist" / folder

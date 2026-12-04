@@ -1,5 +1,10 @@
 # What this release establishes
 
+How should an AI system use supporting evidence when a report sounds
+authoritative, or several reports repeat the same original source? Evidence
+Audits gives researchers controlled comparisons and exact reference answers
+for studying those questions.
+
 Evidence Audits extracts reusable evaluation components from two research
 projects:
 
@@ -14,9 +19,9 @@ projects:
    partitions when it is not. Decision regret separates costly choices from
    equally good actions at a loss tie.
 
-Both manuscripts are under review as of December 2026. This release candidate
-contains reusable methods and documented fixtures. It does not add model
-measurements or change the submitted results.
+Both manuscripts are under review as of December 2026. This release contains
+reusable methods and documented fixtures. The submitted results remain frozen;
+optional visitor-triggered model runs are separate exploratory interactions.
 
 ## Scope of the tools
 
@@ -26,9 +31,39 @@ a shared symmetric source reliability, and a specified binary event prior.
 Its probability bounds are conditional on those assumptions. They are not
 validated confidence intervals for arbitrary web evidence.
 
-The interactive demo displays precomputed references for discrete fictional
-cases. Solving a different case is supported through the local Python API.
-The demo makes no model calls.
+## The interactive example
+
+The opening example asks whether a bridge is closed. Several fictional websites
+give the same answer, and a source check reveals whether they copied one
+announcement. This story makes source dependence concrete: the visible reports
+stay the same while our knowledge of their origins changes.
+
+The explorer displays precomputed references for 48 fictional cases at three
+audit levels. Browsing these references and revealing source relationships
+does not use an API key or call a model. Solving a new mathematical case is
+supported through the local Python API. The Python core remains offline.
+
+The bridge wording is an illustration of the declared binary-event model.
+The page supplies a reference for testing AI reasoning; the reference display
+itself is not an observation of how an AI system behaves.
+
+## Optional live model playground
+
+A visitor may enter their own OpenRouter API key and explicitly ask a selected
+model to answer one fictional case. The browser sends the case directly to the
+fixed OpenRouter endpoint. The password-field key remains in page memory and
+is not saved to browser storage or forwarded through a site backend.
+
+Each request is triggered by the visitor, with no automatic runs or retries.
+The output limit is 1,024 tokens. Input and output usage are charged to the
+visitor's OpenRouter account under the selected model's pricing.
+
+The playground compares a new answer with the corresponding exact reference.
+A single answer can expose a numerical or decision-level discrepancy worth
+investigating. It does not estimate general model performance: that requires a
+defined evaluation protocol, case selection, repeated measurements where
+appropriate, and uncertainty analysis. Live answers are separate from the
+frozen manuscript results.
 
 ## Reproduction boundary
 

@@ -6,15 +6,18 @@ The intended destinations serve different users:
    issue tracker.
 2. **Hugging Face Dataset:** the whitelisted fictional cases and exact reference
    labels, with construction and intended-use documentation.
-3. **Hugging Face Static Space:** the interactive reference explorer, using the
-   precomputed dataset without a model backend or API key.
+3. **Hugging Face Static Space:** a reference explorer that works without a key,
+   plus an optional visitor-triggered OpenRouter playground. The playground sends
+   one case directly from the browser using the visitor's key; no site backend is
+   involved.
 
 ## Prepare locally
 
 ```bash
 PYTHONPATH=src python -m unittest discover -s tests -v
-python scripts/check_release.py
+node --test tests/model_client.test.mjs
 python scripts/build_huggingface.py
+python scripts/check_release.py
 ```
 
 The generated `dist/huggingface-dataset` and `dist/huggingface-space` directories
@@ -47,6 +50,8 @@ provided directly to reviewers.
 - [Hugging Face dataset cards](https://huggingface.co/docs/hub/datasets-cards)
 - [Hugging Face Static Spaces](https://huggingface.co/docs/hub/spaces-sdks-static)
 - [Hugging Face Space requirements](https://huggingface.co/docs/hub/spaces-overview)
+- [OpenRouter chat-completions requests](https://openrouter.ai/docs/api_reference/overview)
+- [OpenRouter authentication and key limits](https://openrouter.ai/docs/api_reference/authentication)
 - [ARR anonymous-review instructions](https://aclrollingreview.org/cfp#instructions-for-two-way-anonymized-review)
 - [TIME submission instructions](https://time.griffith.edu.au/workshop/time2027/submission/)
 

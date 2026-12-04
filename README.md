@@ -19,9 +19,10 @@ Evaluation tools for researchers studying how AI systems use evidence.
 
 </div>
 
-**Four agreeing reports can still be one source.** And a report carrying authority
-cues can change a model's judgment even when the image and origin claim stay
-fixed.
+**Does AI treat a repeated claim as stronger evidence?** Four websites can repeat
+one original announcement. That creates four reports, but only one original
+account to assess. A second question concerns authority cues: how does a report's
+claimed authority change judgments when the image and origin claim stay fixed.
 
 Evidence Audits gives researchers and evaluation engineers **paired-outcome
 analysis and exact reference answers** for studying those effects. Use it to
@@ -69,11 +70,15 @@ in evidence presentation from the inference warranted by a declared source model
 **[Open the reference explorer](https://anormalm.com/evidence-audits/)** — no installation.
 
 1. Start with the default case: four reports supporting the same event.
-2. Select **Full audit** to reveal that all four share one original source.
-3. Watch the warranted interval narrow, then explore other cases and audit levels.
+2. Click **Check the original sources** to see that all four repeat one original account.
+3. Watch the warranted interval narrow. Open **Explore all 48 cases** to try other
+   cases and audit levels.
 
 The explorer displays precomputed exact references for 48 fictional cases.
-It makes no model calls. To solve a case of your own, use the Python tools below.
+Open **Try your own model** to compare an OpenRouter model's answer with the
+reference. This optional playground uses your key for one explicitly requested
+call, capped at 1,024 output tokens and billed to your account. Browsing the
+reference cases remains API-free. To solve a case of your own, use Python below.
 
 ## Quick start
 
@@ -162,12 +167,14 @@ configurations. See the [deployment guide](docs/publishing.md).
 
 ## Checked, documented, and open to inspection
 
-**32 tests**, checked in CI on **Python 3.10, 3.12, and 3.13**. Coverage includes
+**32 Python tests**, checked in CI on **Python 3.10, 3.12, and 3.13**, plus
+**14 offline browser-client tests**. Coverage includes
 analytic cases, source constraints, decision ties, paired transitions,
 clustering, invalid inputs, and consistency with all 144 frozen references.
 
 ```bash
 PYTHONPATH=src python -m unittest discover -s tests -v
+node --test tests/model_client.test.mjs
 python scripts/build_huggingface.py
 python scripts/check_release.py
 ```
