@@ -7,15 +7,15 @@ The intended destinations serve different users:
 2. **Hugging Face Dataset:** the whitelisted fictional cases and exact reference
    labels, with construction and intended-use documentation.
 3. **Hugging Face Static Space:** a reference explorer that works without a key,
-   plus an optional visitor-triggered OpenRouter playground. The playground sends
-   one case directly from the browser using the visitor's key; no site backend is
-   involved.
+   plus optional visitor-triggered OpenRouter checks and fixed evaluation suites.
+   Model requests go directly from the browser using the visitor's key. Report
+   export and comparison happen locally; no site backend is involved.
 
 ## Prepare locally
 
 ```bash
 PYTHONPATH=src python -m unittest discover -s tests -v
-node --test tests/model_client.test.mjs
+node --test tests/*.test.mjs
 python scripts/build_huggingface.py
 python scripts/check_release.py
 ```
@@ -24,6 +24,18 @@ The generated `dist/huggingface-dataset` and `dist/huggingface-space` directorie
 are standalone upload candidates. Neither command uploads data or creates a
 remote repository. Keep the complete working research directory and historical
 archives outside the public Git history.
+
+The browser-client and evaluation tests use simulated requests, not paid model
+calls. Before deploying UI changes, check the opening example, a partial audit
+with a decision tie, the sample report, report downloads and comparison, and the
+mobile layout. Check the batch request count and cancellation state without
+using a live key. The [evaluation guide](evaluation.md) describes the expected
+report contents and failure handling.
+
+Downloaded evaluation reports belong to the visitor's local workflow. They may
+contain that visitor's model outputs and optional instructions. Do not add them
+to a public release merely because the source code and frozen fixtures are
+public. The explicitly simulated sample is a separate teaching artifact.
 
 The author approved the public GitHub repository
 [`Anormalm/evidence-audits`](https://github.com/Anormalm/evidence-audits), the MIT

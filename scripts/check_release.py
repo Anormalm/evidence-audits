@@ -56,7 +56,7 @@ def check():
             failures.append(f"Missing aggregate authority artifact: {name}")
     expected_exports = {
         "huggingface-dataset": {"README.md", "DATA_LICENSE.md", "CITATION.cff", "provenance.json", "cases.jsonl", "references.jsonl", "SHA256SUMS.json"},
-        "huggingface-space": {"README.md", "DATA_LICENSE.md", "CITATION.cff", "provenance.json", "index.html", "model-client.mjs", "LICENSE", "cases.json", "SHA256SUMS.json"},
+        "huggingface-space": {"README.md", "DATA_LICENSE.md", "CITATION.cff", "provenance.json", "index.html", "model-client.mjs", "evaluate.html", "evaluation.mjs", "evaluation-ui.mjs", "LICENSE", "cases.json", "SHA256SUMS.json"},
     }
     for folder, expected in expected_exports.items():
         directory = ROOT / "dist" / folder

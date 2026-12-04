@@ -11,7 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DATASET_FILES = {"DATA_LICENSE.md", "CITATION.cff", "provenance.json", "README.md",
                  "cases.jsonl", "references.jsonl", "SHA256SUMS.json"}
 SPACE_FILES = {"DATA_LICENSE.md", "CITATION.cff", "provenance.json", "README.md",
-               "index.html", "model-client.mjs", "LICENSE", "cases.json", "SHA256SUMS.json"}
+               "index.html", "model-client.mjs", "evaluate.html", "evaluation.mjs", "evaluation-ui.mjs",
+               "LICENSE", "cases.json", "SHA256SUMS.json"}
 
 
 def check_destination(destination, allowed):
@@ -47,7 +48,7 @@ def build():
     shutil.copyfile(ROOT / "huggingface/dataset/README.md", dataset / "README.md")
     for name in ("cases.jsonl", "references.jsonl"):
         shutil.copyfile(source / name, dataset / name)
-    for name in ("README.md", "index.html", "model-client.mjs"):
+    for name in ("README.md", "index.html", "model-client.mjs", "evaluate.html", "evaluation.mjs", "evaluation-ui.mjs"):
         shutil.copyfile(ROOT / "huggingface/space" / name, space / name)
     shutil.copyfile(ROOT / "LICENSE", space / "LICENSE")
     (space / "cases.json").write_text(json.dumps(references, separators=(",", ":")) + "\n")

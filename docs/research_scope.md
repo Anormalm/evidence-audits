@@ -47,23 +47,38 @@ The bridge wording is an illustration of the declared binary-event model.
 The page supplies a reference for testing AI reasoning; the reference display
 itself is not an observation of how an AI system behaves.
 
-## Optional live model playground
+## Optional model checks and evaluation reports
 
 A visitor may enter their own OpenRouter API key and explicitly ask a selected
-model to answer one fictional case. The browser sends the case directly to the
-fixed OpenRouter endpoint. The password-field key remains in page memory and
-is not saved to browser storage or forwarded through a site backend.
+model to answer one fictional case or a fixed evaluation suite. The browser
+sends case inputs directly to the fixed OpenRouter endpoint. The password-field
+key remains in page memory and is not saved to browser storage or forwarded
+through a site backend.
 
-Each request is triggered by the visitor, with no automatic runs or retries.
-The output limit is 1,024 tokens. Input and output usage are charged to the
-visitor's OpenRouter account under the selected model's pricing.
+The visitor starts a run with its request count visible. Suite requests execute
+sequentially, with one completion per case–audit row, a 1,024-output-token cap,
+and no retries. A failure or cancellation stops the run and preserves a partial
+report. Usage is charged to the visitor's OpenRouter account under the selected
+model's pricing.
 
-The playground compares a new answer with the corresponding exact reference.
-A single answer can expose a numerical or decision-level discrepancy worth
-investigating. It does not estimate general model performance: that requires a
-defined evaluation protocol, case selection, repeated measurements where
-appropriate, and uncertainty analysis. Live answers are separate from the
-frozen manuscript results.
+The practical output is a report of where a model's probability bounds or
+decisions differ from the exact references. A researcher can save a baseline,
+change the model or optional instruction, and compare the same case roster.
+Comparisons retain only paired valid answers and expose their denominator and
+exclusions. The JSON, HTML, and Markdown exports carry the configuration and
+case-level evidence needed to inspect those results.
+
+These are descriptive diagnostics from a fixed suite, not a claim of general
+model performance or statistical significance. The sampled and designed cohorts
+are kept separate; three audit versions of one case are related measurements.
+Live answers are separate from the frozen manuscript results, and the sample
+report is explicitly simulated. See the [evaluation guide](evaluation.md) for
+the workflow, metrics, and interpretation.
+
+A retrieval or fact-checking team can adapt the controlled problems to its own
+evaluation process. Testing an actual deployed assistant still requires an
+adapter for that system's retrieval and answering workflow; the website's
+model checks do not perform that integration.
 
 ## Reproduction boundary
 

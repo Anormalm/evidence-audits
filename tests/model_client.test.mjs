@@ -99,3 +99,14 @@ test('bound error and decision regret measure different quantities', () => {
   const result=compareAnswer({...answer,lower:.4,upper:.6,action:'true'},{lower:.25,upper:.75,prescribed_action:'abstain'});
   assert(Math.abs(result.endpoint_mae_pp-15)<1e-10);assert.equal(result.regret,.55);assert.equal(result.chosen_worst_case_loss,.75);assert.equal(result.optimal_action,false);
 });
+
+test('additional instructions are explicit, bounded, and passed without changing the default prompt', async () => {
+  const base=buildRequest({model:args.model,input});
+  assert.deepEqual(buildRequest({model:args.model,input,additionalInstruction:''}),base);
+  const custom=buildRequest({model:args.model,input,additionalInstruction:'Check source dependence.'});
+  assert(custom.messages[0].content.endsWith('Check source dependence.'));assert.equal(custom.messages[1].content,base.messages[1].content);
+  assert.throws(()=>buildRequest({model:args.model,input,additionalInstruction:'x'.repeat(1001)}));
+  assert.throws(()=>buildRequest({model:args.model,input,additionalInstruction:null}));
+  let calls=0;await assert.rejects(runCase({...args,additionalInstruction:'Use '+args.apiKey,fetchImpl:async()=>{calls++;return response();}}),/Keep the API key/);assert.equal(calls,0);
+  await runCase({...args,additionalInstruction:'Check source dependence.',fetchImpl:async(url,options)=>{assert(JSON.parse(options.body).messages[0].content.includes('Check source dependence.'));return response();}});
+});

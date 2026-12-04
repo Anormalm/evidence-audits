@@ -12,7 +12,7 @@
     a{color:inherit;text-underline-offset:4px}button,select,input{font:inherit}button,summary,select{cursor:pointer}button,a,select,summary{touch-action:manipulation}
     :focus-visible{outline:3px solid #508c70;outline-offset:5px}button{border:0}h1,h2,h3,p{margin:0}h2,h3{font-weight:normal}h1{font-size:clamp(38px,5.5vw,62px);line-height:1.04;font-weight:normal;letter-spacing:-1.6px}h2{font-size:21px}h3{font-size:18px}
     .shell{max-width:1060px;margin:0 auto;padding:0 36px}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:20px}.brand{font-size:21px;font-weight:bold;letter-spacing:-.4px}.nav a{font-size:15px;color:var(--muted);text-decoration:none}.nav a:hover{text-decoration:underline}
-    .intro{padding:42px 0 30px}.intro p{color:var(--muted);font-size:18px;max-width:580px;margin-top:15px}.intro h1 span{display:block}
+    .intro{padding:42px 0 30px}.intro p{color:var(--muted);font-size:18px;max-width:580px;margin-top:15px}.intro h1 span{display:block}.intro-actions{display:flex;align-items:center;flex-wrap:wrap;gap:20px;margin-top:22px}.intro-actions .primary{margin:0;text-decoration:none}.intro-actions .text-button{display:inline-flex;align-items:center}
     .experiment{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}.experiment-grid{display:grid;grid-template-columns:1.1fr 1fr}.observations{padding:30px;border-right:1px solid var(--line);display:flex;flex-direction:column}.section-label{font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted);margin-bottom:16px}.report-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.case-label{font-size:14px;color:var(--muted);white-space:nowrap}
     .reports{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:20px 0}.report{border:1px solid var(--line);border-radius:5px;text-align:center;padding:13px 3px 10px;background:var(--paper)}.report-id{display:block;font-size:12px;color:var(--muted)}.report strong{display:block;font-size:19px;line-height:1.8;font-weight:normal;color:var(--accent)}.report small{display:block;font-size:12px}.report.negative strong{color:var(--negative)}
     .origins{margin-bottom:23px;min-height:68px}.origin-title{font-size:17px;color:var(--accent)}.origin-note{font-size:14px;color:var(--muted);margin-top:3px}.source-groups{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;list-style:none;padding:0}.source-groups li{font-size:12px;border:1px solid var(--line);border-radius:4px;padding:4px 7px}.source-groups span{color:var(--muted);margin-left:6px}
@@ -34,6 +34,7 @@
     <header class="intro">
       <h1>Does AI mistake repetition<span>for stronger evidence?</span></h1>
       <p>Imagine <span id="story-count">four</span> websites reporting on a bridge closure. Are these independent accounts—or copies of one announcement?</p>
+      <div class="intro-actions"><a class="primary" href="evaluate.html">Evaluate your model</a><a class="text-button" href="evaluate.html?sample=1">See a sample report</a></div>
     </header>
     <p class="loading" id="status" role="status">Loading the example…</p>
     <div id="explorer" hidden>
@@ -63,6 +64,7 @@
           <summary>Try your own model</summary>
           <div class="details-body">
             <p class="playground-intro">Would your model give the same answer? Choose an OpenRouter model and send it the case above. We compare its answer with the mathematical reference.</p>
+            <p class="small" style="margin-bottom:18px">For a repeatable set of cases and downloadable comparisons, <a href="evaluate.html">run an evaluation</a>.</p>
             <p class="small" id="selected-case" style="margin-bottom:18px"></p>
             <div class="model-fields">
               <div><label for="api-key">Your OpenRouter API key</label><input id="api-key" type="password" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="Paste your key for this session" aria-describedby="key-note"><p class="field-note" id="key-note">Kept only in this page’s memory and sent directly to OpenRouter. <a href="https://openrouter.ai/settings/keys" target="_blank" rel="noopener noreferrer">Create a key with a spending limit ↗</a></p></div>

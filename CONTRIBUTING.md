@@ -10,8 +10,8 @@ checkable case. Keep empirical measurements separate from synthetic fixtures.
 Run `PYTHONPATH=src python -m unittest discover -s tests -v` before opening a
 pull request. New functionality should include a meaningful regression test.
 Preserve the default offline behavior. The optional OpenRouter playground needs
-an explicit visitor action and key. Run `node --test tests/model_client.test.mjs`
-when changing that client; its network calls are simulated. Tests must never
+an explicit visitor action and key. Run `node --test tests/*.test.mjs`
+when changing the client or evaluation workflow; their network calls are simulated. Tests must never
 call paid providers. Keep keys out of storage, logs, downloaded results, and
 model prompts.
 

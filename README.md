@@ -12,6 +12,7 @@ Evaluation tools for researchers studying how AI systems use evidence.
 [![Code license: MIT](https://img.shields.io/badge/code-MIT-69736b)](LICENSE)
 
 **[Try the live demo →](https://anormalm.com/evidence-audits/)**
+&nbsp; · &nbsp; [Evaluate a model](https://anormalm.com/evidence-audits/evaluate.html)
 &nbsp; · &nbsp; [Quick start](#quick-start)
 &nbsp; · &nbsp; [Download](https://github.com/Anormalm/evidence-audits/releases/tag/v0.1.0rc1)
 &nbsp; · &nbsp; [Data](#research-data)
@@ -79,6 +80,28 @@ Open **Try your own model** to compare an OpenRouter model's answer with the
 reference. This optional playground uses your key for one explicitly requested
 call, capped at 1,024 output tokens and billed to your account. Browsing the
 reference cases remains API-free. To solve a case of your own, use Python below.
+
+## Evaluate a model, then compare a change
+
+**[Run an evaluation](https://anormalm.com/evidence-audits/evaluate.html)**
+· [See a simulated report without a key](https://anormalm.com/evidence-audits/evaluate.html?sample=1)
+
+1. Choose a fixed test set and an OpenRouter model. The quick check makes
+   12 requests: four cases, each with three levels of source information.
+2. Inspect the largest probability-range errors, costly decisions, and failed
+   requests. Download a readable report and JSON for later comparison.
+3. Change the model or add an instruction, run the same set, and load your
+   previous JSON report. The comparison matches valid answers on identical
+   problems and reports what improved or worsened.
+
+The sampled and stress sets each make 72 requests and are kept separate.
+Requests run sequentially, stop at the first failure or cancellation, and keep
+partial results. Each request is capped at 1,024 output tokens and billed to the
+visitor's OpenRouter account. Keys stay out of saved reports.
+
+This is a diagnostic on controlled evidence problems, with one completion per
+problem. The [evaluation guide](docs/evaluation.md) explains the metrics,
+comparison rules, and what integrating a real retrieval system would require.
 
 ## Quick start
 
@@ -168,13 +191,13 @@ configurations. See the [deployment guide](docs/publishing.md).
 ## Checked, documented, and open to inspection
 
 **32 Python tests**, checked in CI on **Python 3.10, 3.12, and 3.13**, plus
-**14 offline browser-client tests**. Coverage includes
+offline browser-client and evaluation-report tests. Coverage includes
 analytic cases, source constraints, decision ties, paired transitions,
 clustering, invalid inputs, and consistency with all 144 frozen references.
 
 ```bash
 PYTHONPATH=src python -m unittest discover -s tests -v
-node --test tests/model_client.test.mjs
+node --test tests/*.test.mjs
 python scripts/build_huggingface.py
 python scripts/check_release.py
 ```
