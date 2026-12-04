@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "description": "Numerical export from final Paper B Study 3; this is not a new model evaluation.",
+  "source_files": [
+    {
+      "path": "work/paper_upgrade/paper_b_lineage_replication/labels/cases.json",
+      "sha256": "a103cc056b87d1eb1952b31adcf7ac6df77976214e6258d1516ee852b4e004f2"
+    },
+    {
+      "path": "work/paper_upgrade/paper_b_lineage_replication/labels/targets.json",
+      "sha256": "e8fb6a4ce81b483f7289bab32410ce668def6d066637b35a2b6a9e684c271b2a"
+    },
+    {
+      "path": "work/paper_upgrade/paper_b_lineage_replication/prepare.py",
+      "sha256": "d057d7401b888d303bc9300c72c80f52985307ba247482780772f5126b228d15"
+    },
+    {
+      "path": "work/paper_upgrade/paper_b_lineage_study3/oracle.py",
+      "sha256": "955ab2c328076421037efd9745583275cd3d729a096f444a5723399234a547cd"
+    }
+  ],
+  "case_count": 48,
+  "cohort_counts": {
+    "fresh4": 24,
+    "stress8": 24
+  },
+  "reference_count": 144,
+  "original_format_specific_labels_checked": 432,
+  "original_oracle_exact_matches": 144,
+  "conversion": {
+    "readings": "Original 0 maps to -1; original 1 remains +1.",
+    "audits": "Derived from original source partition and original prepare.py audit rules. Only disclosed pair relations are included in inputs.",
+    "labels": "All 3 original format-specific labels match each numerical reference.",
+    "hidden_fields_omitted": [
+      "source_partition",
+      "latent_y",
+      "kinds",
+      "profile",
+      "assets"
+    ],
+    "other_exclusions": [
+      "Images and fonts",
+      "Provider responses and request/account logs",
+      "Presentation templates and modality conditions"
+    ]
+  },
+  "output_files": {
+    "cases.jsonl": "14283c597f1bdaa067f6cf4aae7734be808fb86454bbab8a1c54d0fdac40a5da",
+    "references.jsonl": "7b944ff82bc3b5a05b4fbf320045ae50e52dc1e4268e174b3c1f80339f0a56b2"
+  },
+  "interpretation": "24 sampled four-report cases and 24 designed eight-report cases. Cohorts differ in construction and record count. Reference labels are not model predictions."
+}
