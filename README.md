@@ -6,7 +6,7 @@
 This project makes that distinction inspectable, alongside a paired test of
 how authority cues change model errors.
 
-**[Try the live reference explorer](https://anormalm.github.io/evidence-audits/)**
+**[Try the live reference explorer](https://anormalm.com/evidence-audits/)**
 · [Quick start](#quick-start) · [Dataset](data/dependence/) · [Contribute](CONTRIBUTING.md)
 
 ![The same four agreeing reports can arise from one copied source or four independent originals. Under the stated illustrative model, these give 80% and 99.61% posteriors.](assets/source-dependence.svg)
